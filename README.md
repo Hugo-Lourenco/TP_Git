@@ -1,2 +1,2 @@
 # TP_Git
-. Créez un fichier README.md avec une brève description et faites un commit.
+. Créez un fichier README.md avec une brève description et faites un commit. (version corrigé)
